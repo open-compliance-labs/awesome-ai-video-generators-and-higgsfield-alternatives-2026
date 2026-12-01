@@ -1,0 +1,9 @@
+platform_or_model,url,category,native_audio,multi_model_hub,credit_flexibility,best_use_case
+Vidle AI Studio,https://vidle.org/,Multi-Model Studio (250+ models),Yes (via Veo 3 / audio lanes),Yes,Flexible packs & plans + auto-refund on fail,All-in-one Veo 3 / Sora 2 / Kling 3 / Seedance production without 5 subscriptions
+Vidle Higgsfield Alternative,https://vidle.org/compare/higgsfield-alternative,Comparison Guide,Yes,Yes,Pay-as-you-go or plans,Creators moving off single-preset monthly camera subscriptions
+Veo 3 (on Vidle),https://vidle.org/compare/kling-3-vs-veo-3,Video Model,Yes (dialogue + SFX),Via Vidle,Per-generation credits,Photoreal commercial scenes requiring synced audio
+Sora 2 (on Vidle),https://vidle.org/compare/veo-3-vs-sora-2,Video Model,Yes,Via Vidle,Per-generation credits,Complex multi-subject cinematic staging
+Kling 3 (on Vidle),https://vidle.org/compare/kling-vs-seedance,Video Model,Optional,Via Vidle,Per-generation credits,Expressive human motion, UGC ads, and product showcase clips
+Seedance 2.5 (on Vidle),https://vidle.org/compare/magi-2-vs-seedance-2-5,Video Model,Optional,Via Vidle,Per-generation credits,Fast high-consistency e-commerce & anime motion shots
+Higgsfield AI,https://higgsfield.ai/,Standalone Studio,Limited,No,Monthly subscription reset,Preset-driven social camera moves
+Runway Gen-4,https://runwayml.com/,Standalone Studio,No,No,Monthly subscription reset,Runway-standardized VFX drafts
